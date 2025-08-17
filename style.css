@@ -1,0 +1,138 @@
+
+    body{
+        background-color: rgba(191, 232, 232, 0.199);
+    }
+    .box{
+        display: grid;
+        grid-template-columns: auto;
+        padding: 80px;
+        margin-left: 270px;
+        margin-top: -40px;
+       
+    }
+    .one{
+        background-color: white;
+        width: 640px;
+        height: 210px;
+        padding: 20px;
+         
+    }
+    .heading{
+        color: rgb(20, 213, 213);
+        font-size:x-large;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+         
+    }
+    .desone{
+        color: rgb(215, 210, 210);
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+    .one, .two, .three {
+    border-radius: 10px;
+}
+.one, .two, .three {
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .box {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .one {
+        width: 100%;
+        height: auto;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .two, .three {
+        width: 100%;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    button {
+        margin-left: 0;
+    }
+
+    .twenty, .month, .destwo, h3, .points {
+        margin-left: 10px;
+    }
+}
+
+        
+        
+
+    .header{
+        color: rgb(194, 234, 49);
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+    .two{
+        background-color: rgb(20, 213, 213);
+        width: 320px;
+        height:300px;
+        padding: 10px;
+        color: white;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+         
+    }
+    .three{
+        background-color:rgba(20, 213, 213, 0.407);
+        width: 320px;
+        height: 300px;
+        padding: 10px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+         
+    }
+    .container{
+        display: flex;
+       
+    }
+    .twenty{
+        font-size: xx-large;
+        margin-left: 30px;
+    }
+    .month{
+        font-size: larger;
+        margin-left: 30px;
+        margin-top: 35px;
+    }
+    span{
+        font-size: medium;
+        color: rgba(128, 128, 128, 0.521);
+    }
+    .destwo{
+        color: whitesmoke;
+        font-size: large;
+        margin-left: 30px;
+    }
+    button{
+        width: 200px;
+        height: 45px;
+        color: white;
+        font-size: medium;
+        background-color: rgba(255, 251, 38, 0.836);
+        border-radius: 5px;
+        padding: 5px;
+        margin-left: 50px;
+    }
+    button:hover{
+        background-color: rgb(255, 251, 38);
+        
+    }
+    h3{
+        margin-left: 30px;
+        color: white;
+    }
+    .points{
+        margin-left: 30px;
+        color: white;
+        line-height: 15px;
+    }
+    
+    
